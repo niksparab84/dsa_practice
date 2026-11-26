@@ -39,14 +39,15 @@ public class ContainerWithMostWater {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.out.println("Enter the number of elements in the array:");
-        int n = scanner.nextInt();
-        int[] inputArr = new int[n];
+        //System.out.println("Enter the number of elements in the array:");
+        //int n = scanner.nextInt();
+        //int[] inputArr = new int[n];
 
-        System.out.println("Enter the elements in the array:");
-        for(int i=0; i<n; i++) {
-            inputArr[i] = scanner.nextInt();
-        }
+        //System.out.println("Enter the elements in the array:");
+        //for(int i=0; i<n; i++) {
+        //    inputArr[i] = scanner.nextInt();
+        //}
+        int[] inputArr = {3, 4, 1, 2, 2, 4, 1, 3, 2};
 
         int maxArea = maxArea(inputArr);
         System.out.println("Output: " + maxArea);
