@@ -1,0 +1,39 @@
+Difficulty	Title	Frequency	Acceptance Rate	Link	Topics
+HARD	Lexicographically Smallest Generated String	100.0
+https://leetcode.com/problems/lexicographically-smallest-generated-string
+MEDIUM	Double Modular Exponentiation
+https://leetcode.com/problems/double-modular-exponentiation
+EASY	Furthest Point From Origin
+https://leetcode.com/problems/furthest-point-from-origin	String, Counting
+MEDIUM	Count Submatrices with Top-Left Element and Sum Less Than k
+https://leetcode.com/problems/count-submatrices-with-top-left-element-and-sum-less-than-k
+MEDIUM	Mark Elements on Array by Performing Queries
+https://leetcode.com/problems/mark-elements-on-array-by-performing-queries
+MEDIUM	Second Highest Salary
+https://leetcode.com/problems/second-highest-salary	Database
+MEDIUM	Partition Labels
+https://leetcode.com/problems/partition-labels	Hash Table, Two Pointers, String, Greedy
+EASY	Two Sum
+https://leetcode.com/problems/two-sum	Array, Hash Table
+MEDIUM	Merge Intervals
+https://leetcode.com/problems/merge-intervals	Array, Sorting, Quicksort
+EASY	Valid Parentheses
+https://leetcode.com/problems/valid-parentheses	String, Stack, Bracket Sequences
+MEDIUM	Number of Islands
+https://leetcode.com/problems/number-of-islands	Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix
+EASY	Longest Common Prefix
+https://leetcode.com/problems/longest-common-prefix	Array, String, Trie
+EASY	Next Greater Element I
+https://leetcode.com/problems/next-greater-element-i	Array, Hash Table, Stack, Monotonic Stack
+MEDIUM	Reverse Words in a String
+https://leetcode.com/problems/reverse-words-in-a-string	Two Pointers, String
+MEDIUM	Minimum Number of Days to Make m Bouquets
+https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets	Array, Binary Search
+HARD	Remove Boxes
+https://leetcode.com/problems/remove-boxes	Array, Dynamic Programming, Memoization
+MEDIUM	Design an ATM Machine
+https://leetcode.com/problems/design-an-atm-machine	Array, Greedy, Design
+MEDIUM	Minimum Number of Arrows to Burst Balloons
+https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons	Array, Greedy, Sorting
+HARD	Maximum Employees to Be Invited to a Meeting
+https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting	Array, Dynamic Programming, Depth-First Search, Graph Theory, Topological Sort, Kosaraju's Algorithm, Tarjan's SCC Algorithm
