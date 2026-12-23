@@ -1,0 +1,25 @@
+Difficulty	Title	Frequency	Acceptance Rate	Link	Topics
+MEDIUM	Longest Consecutive Sequence	100.0
+https://leetcode.com/problems/longest-consecutive-sequence	Array, Hash Table, Union-Find
+MEDIUM	Spiral Matrix	99.4
+https://leetcode.com/problems/spiral-matrix	Array, Matrix, Simulation
+MEDIUM	Longest Substring Without Repeating Characters	95.1
+https://leetcode.com/problems/longest-substring-without-repeating-characters	Hash Table, String, Sliding Window
+MEDIUM	Remove Duplicates from Sorted Array II	93.8
+https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii	Array, Two Pointers
+MEDIUM	Search a 2D Matrix	91.8
+https://leetcode.com/problems/search-a-2d-matrix	Array, Binary Search, Matrix
+MEDIUM	3Sum	87.8
+https://leetcode.com/problems/3sum	Array, Two Pointers, Sorting
+MEDIUM	Group Anagrams	87.8
+https://leetcode.com/problems/group-anagrams	Array, Hash Table, String, Sorting
+EASY	Remove Duplicates from Sorted Array	87.2
+https://leetcode.com/problems/remove-duplicates-from-sorted-array	Array, Two Pointers
+HARD	Minimum Window Substring	74.4
+https://leetcode.com/problems/minimum-window-substring	Hash Table, String, Sliding Window
+MEDIUM	Valid Sudoku	73.4
+https://leetcode.com/problems/valid-sudoku	Array, Hash Table, Matrix
+MEDIUM	Sort Characters By Frequency	60.9
+https://leetcode.com/problems/sort-characters-by-frequency	Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting
+
+Best time to buy and sell stock
